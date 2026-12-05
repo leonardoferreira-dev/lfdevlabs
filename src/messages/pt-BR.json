@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "LF DevLabs — Engenharia de software",
-    "description": "A LF DevLabs projeta e constrói software sob medida, aplicativos, sistemas web, integrações, automações e IA aplicada para empresas no Brasil e no exterior."
+    "description": "A LF DevLabs projeta e desenvolve software sob medida, aplicações web e mobile, integrações e sistemas empresariais para empresas no Brasil e no exterior."
   },
   "LanguageSwitcher": {
     "label": "Selecionar idioma",
@@ -20,7 +20,7 @@
     "primary": "Principal"
   },
   "Footer": {
-    "summary": "Engenharia de software feita no Brasil, para empresas daqui e de outros países.",
+    "summary": "Software sob medida, do Brasil, para empresas daqui e de fora.",
     "navigate": "Navegar",
     "services": "Serviços",
     "approach": "Método",
@@ -34,40 +34,40 @@
   },
   "Home": {
     "eyebrow": "Engenharia de software",
-    "title": "Feito em torno do problema.",
-    "titleAccent": "Construído para durar.",
-    "description": "A LF DevLabs projeta e constrói software para empresas que precisam de mais do que uma ferramenta genérica. Produtos, sistemas e as conexões entre eles — moldados pela operação e feitos para continuar compreensíveis depois do lançamento.",
-    "primaryCta": "Conhecer os serviços",
+    "title": "Feito sob medida.",
+    "titleAccent": "Para o negócio.",
+    "description": "A LF DevLabs projeta e desenvolve sistemas sob medida, aplicações web, aplicativos e integrações para empresas no Brasil e no exterior. O software acompanha a operação e fica claro o bastante para ser usado, mantido e ampliado.",
+    "primaryCta": "Ver os serviços",
     "secondaryCta": "Ver como trabalhamos",
     "reach": "Do Brasil. Para empresas daqui e de fora.",
     "spec": {
-      "practice": { "label": "Atuação", "value": "Engenharia de software" },
+      "practice": { "label": "Área", "value": "Engenharia de software" },
       "origin": { "label": "Origem", "value": "Brasil" },
-      "market": { "label": "Mercado", "value": "Nacional e internacional" },
-      "focus": { "label": "Foco", "value": "Produtos, sistemas, integração" }
+      "market": { "label": "Mercado", "value": "Brasil e exterior" },
+      "focus": { "label": "Foco", "value": "Sistemas sob medida" }
     },
-    "outcomesTitle": "Para que o trabalho serve.",
-    "outcomesDescription": "O resultado útil é um negócio que se move com mais clareza.",
+    "outcomesTitle": "O que este trabalho entrega.",
+    "outcomesDescription": "Um escopo que dá para acompanhar, software alinhado à operação e um sistema que a equipe consegue manter depois do lançamento.",
     "outcomes": {
       "clarity": {
-        "title": "Um caminho que se acompanha",
-        "description": "Escopo, sequência e decisões permanecem visíveis enquanto o software é feito."
+        "title": "Um escopo que se acompanha",
+        "description": "Prioridades, sequência e decisões ficam visíveis enquanto o software é desenvolvido."
       },
       "fit": {
-        "title": "Software que cabe no trabalho",
-        "description": "A operação é o ponto de partida. O sistema é construído em volta dela."
+        "title": "Software alinhado ao trabalho",
+        "description": "O sistema segue a operação: as pessoas, o processo e as decisões que importam."
       },
       "continuity": {
-        "title": "Um sistema que pode continuar",
-        "description": "O lançamento importa. A capacidade de manter o que foi lançado também."
+        "title": "Feito para ser mantido",
+        "description": "O lançamento é o começo. O software fica organizado para ser mantido, ampliado e passado adiante."
       }
     },
-    "servicesTitle": "Onde o problema costuma estar.",
+    "servicesTitle": "Por onde o trabalho costuma começar.",
     "servicesDescription": "Seis tipos de trabalho. Um critério: o que o negócio precisa conseguir fazer.",
     "services": {
       "custom": {
         "title": "Software sob medida",
-        "description": "Quando a operação já não cabe nas ferramentas com que começou."
+        "description": "Quando planilhas e ferramentas prontas já não cabem na operação."
       },
       "mobile": {
         "title": "Aplicativos",
@@ -75,7 +75,7 @@
       },
       "web": {
         "title": "Sistemas web",
-        "description": "Quando o dia a dia ainda está espalhado em arquivos e conferências manuais."
+        "description": "Quando o dia a dia ainda está dividido entre arquivos e conferências manuais."
       },
       "integrations": {
         "title": "Integrações",
@@ -87,14 +87,14 @@
       },
       "ai": {
         "title": "Inteligência artificial",
-        "description": "Quando um modelo pode ocupar um lugar real no fluxo de trabalho."
+        "description": "Quando um modelo pode ocupar um lugar definido no fluxo de trabalho."
       }
     },
-    "methodTitle": "Um trabalho, em sequência.",
-    "methodDescription": "Começamos pela restrição. A tecnologia entra depois que o problema está claro.",
+    "methodTitle": "Um projeto, em sequência.",
+    "methodDescription": "Começamos pelo negócio. A tecnologia entra depois que o problema está claro.",
     "steps": {
       "understand": {
-        "title": "Compreender",
+        "title": "Entender",
         "description": "O que está travado, quem sente isso e o que um resultado útil mudaria."
       },
       "shape": {
@@ -103,94 +103,94 @@
       },
       "build": {
         "title": "Construir",
-        "description": "Software funcionando, em etapas que podem ser acompanhadas."
+        "description": "Software funcionando, em etapas que podem ser revisadas."
       },
       "remain": {
-        "title": "Deixar pronto para durar",
-        "description": "Um sistema que pode ser mantido, ampliado ou entregue a outro time."
+        "title": "Deixar fácil de manter",
+        "description": "Um sistema que pode ser sustentado, ampliado ou passado adiante."
       }
     },
-    "methodCta": "Ler o método",
-    "statement": "A tecnologia é o meio. O resultado é um negócio que se move com mais clareza.",
-    "closeTitle": "Quando o próximo passo é um sistema de verdade.",
-    "closeText": "Assumimos trabalhos em que o software precisa caber na empresa. O modo como um trabalho começa faz parte do método.",
-    "closeCta": "Ver como um trabalho começa"
+    "methodCta": "Ver como trabalhamos",
+    "statement": "A tecnologia serve ao negócio. O resultado é um software em que a empresa pode confiar.",
+    "closeTitle": "Quando a empresa precisa de um sistema próprio.",
+    "closeText": "Assumimos software sob medida, produtos e os sistemas em volta deles. Se esse é o próximo passo, é assim que um projeto começa.",
+    "closeCta": "Ver como um projeto começa"
   },
   "ServicesPage": {
     "metaTitle": "Serviços",
-    "metaDescription": "Software sob medida, aplicativos, sistemas web, integrações, automações e IA aplicada — engenharia definida pelo problema.",
+    "metaDescription": "Software sob medida, aplicações web e mobile, integrações, automações e IA aplicada para empresas que já não se resolvem com ferramenta genérica.",
     "eyebrow": "Serviços",
-    "title": "Trabalho definido pelo problema.",
-    "titleAccent": "Feito para a operação.",
-    "description": "A LF DevLabs projeta e constrói o software de que uma empresa precisa quando a ferramenta genérica já não basta. Cada trabalho começa pela operação.",
+    "title": "O que desenvolvemos.",
+    "titleAccent": "Do jeito que a empresa opera.",
+    "description": "Software sob medida, aplicações web e mobile, integrações, automações e inteligência artificial aplicada. Cada projeto começa pela operação, não por um produto genérico.",
     "problem": "O problema",
-    "build": "O que construímos",
-    "result": "O que muda",
+    "build": "O que desenvolvemos",
+    "result": "O que a empresa ganha",
     "items": {
       "custom": {
         "title": "Software sob medida",
-        "problem": "A operação cresceu além de planilhas, caixas de entrada e produtos que não foram feitos para ela.",
-        "build": "Software moldado pelo processo, pelas pessoas que o usam e pelas decisões que elas precisam tomar.",
-        "result": "Um sistema que a empresa consegue operar, explicar e continuar evoluindo."
+        "problem": "Planilhas, e-mails e ferramentas de prateleira já não dão conta da operação.",
+        "build": "Um sistema desenhado em torno do processo, de quem o usa e das decisões que precisam ser tomadas.",
+        "result": "Software que a empresa consegue operar no dia a dia, explicar para a equipe e continuar melhorando."
       },
       "mobile": {
         "title": "Aplicativos",
-        "problem": "O trabalho acontece longe da mesa, e o produto precisa estar com a pessoa.",
-        "build": "Aplicativos com uma função clara, comportamento confiável e uma interface que respeita o contexto de uso.",
-        "result": "Um produto que se usa onde o trabalho de fato acontece."
+        "problem": "O trabalho acontece fora da mesa, e a ferramenta precisa estar com quem executa.",
+        "build": "Aplicativos com uma função clara, comportamento confiável e uma interface adequada ao uso real.",
+        "result": "Um produto que a equipe usa onde o trabalho de fato acontece."
       },
       "web": {
         "title": "Sistemas web",
-        "problem": "O negócio depende de processos ainda espalhados em abas, arquivos e conferências manuais.",
-        "build": "Aplicações e plataformas web que organizam o trabalho, a informação e quem pode agir sobre ela.",
-        "result": "Uma operação que pode ser acompanhada de um só lugar."
+        "problem": "Os processos ainda estão divididos entre abas, arquivos e conferências manuais.",
+        "build": "Aplicações web que organizam o trabalho, os dados e quem pode agir sobre eles.",
+        "result": "Um lugar para acompanhar a operação, em vez de um conjunto de arquivos soltos."
       },
       "integrations": {
         "title": "Integrações",
         "problem": "A informação existe, mas para na fronteira de cada sistema.",
-        "build": "APIs e conexões que levam o dado até o lugar em que uma decisão ou um próximo passo depende dele.",
-        "result": "Menos fatos redigitados e menos lacunas silenciosas entre ferramentas."
+        "build": "APIs e conexões que levam o dado até onde a próxima decisão depende dele.",
+        "result": "Menos redigitação e menos falhas entre as ferramentas que a empresa já usa."
       },
       "automation": {
         "title": "Automações",
-        "problem": "O tempo vai para uma repetição que uma pessoa não deveria precisar memorizar.",
-        "build": "Fluxos que seguem o caminho repetível e deixam as exceções visíveis para alguém julgar.",
-        "result": "Mais espaço para o trabalho que pede atenção."
+        "problem": "O tempo se perde em repetições que não deveriam depender de alguém lembrar o passo a passo.",
+        "build": "Fluxos que executam o caminho repetível e deixam as exceções visíveis para uma pessoa decidir.",
+        "result": "Mais atenção para o trabalho que realmente precisa dela."
       },
       "ai": {
         "title": "Inteligência artificial",
-        "problem": "Há uma tarefa em que linguagem, classificação ou previsão podem ajudar — e uma demonstração não é um fluxo de trabalho.",
-        "build": "IA aplicada a uma função específica, com lugar no processo e um critério para quando ela não deve decidir sozinha.",
-        "result": "Um ganho prático, dentro do trabalho que as pessoas já fazem."
+        "problem": "Há uma tarefa em que linguagem, classificação ou previsão ajudariam, mas uma demonstração não é um processo.",
+        "build": "IA aplicada a uma função específica, com lugar definido no fluxo e um limite para o que ela decide sozinha.",
+        "result": "Um ganho prático dentro do trabalho que as pessoas já fazem."
       }
     },
-    "note": "Interfaces, dados, APIs, mobile, automação e IA aplicada são escolhidos pelo problema. Não são reunidos como uma coleção de selos."
+    "note": "Interface, dados, APIs, mobile, automação e IA são escolhidos pelo problema. São o meio de construir o sistema, não uma lista de credenciais."
   },
   "ApproachPage": {
     "metaTitle": "Método",
-    "metaDescription": "Como um trabalho da LF DevLabs acontece: compreender a restrição, definir a solução, construir com clareza e deixar o sistema pronto para durar.",
+    "metaDescription": "Como um projeto da LF DevLabs acontece: entender o negócio, definir a solução, construir em etapas e deixar o sistema fácil de manter.",
     "eyebrow": "Método",
-    "title": "Da restrição ao software funcionando.",
-    "titleAccent": "Numa ordem que se acompanha.",
-    "description": "Um trabalho é uma sequência, não um pacote. Combinamos o problema, os limites e o resultado antes que a construção vire a conversa inteira.",
+    "title": "Como um projeto acontece.",
+    "titleAccent": "Em uma ordem clara.",
+    "description": "Combinamos o problema, os limites e o resultado antes que o desenvolvimento vire a conversa inteira. A sequência fica visível. A engenharia fica conosco.",
     "stepsTitle": "A sequência",
-    "stepsDescription": "Quatro movimentos. O detalhe muda com a empresa. A ordem, não.",
+    "stepsDescription": "Quatro etapas. O detalhe muda com a empresa. A ordem, não.",
     "steps": {
       "understand": {
-        "title": "Compreender a restrição",
+        "title": "Entender o negócio",
         "description": "Começamos pela operação: o que está travado, quem sente isso, o que não pode mudar e como é um bom resultado. A tecnologia entra depois que esse quadro está claro."
       },
       "shape": {
         "title": "Definir a solução",
-        "description": "Delimitamos o escopo, as fronteiras e a sequência. Fica visível o que será construído, o que vai esperar e o que precisamos de quem conhece o trabalho."
+        "description": "Fechamos o escopo, os limites e a sequência. Fica claro o que será construído, o que fica para depois e o que precisamos de quem conhece o trabalho."
       },
       "build": {
-        "title": "Construir com clareza",
-        "description": "O trabalho chega como software funcionando, em etapas que podem ser acompanhadas. As decisões ficam explícitas, para o resultado não depender de uma conversa que ninguém registrou."
+        "title": "Construir em etapas",
+        "description": "O trabalho chega como software funcionando, em etapas que podem ser revisadas. As decisões ficam registradas, para o resultado não depender de uma conversa que ninguém anotou."
       },
       "remain": {
-        "title": "Deixar pronto para durar",
-        "description": "Um lançamento não encerra a responsabilidade. Deixamos o sistema compreensível, para que possa ser mantido, ampliado ou entregue a outro time."
+        "title": "Deixar fácil de manter",
+        "description": "Um lançamento não encerra a responsabilidade. Deixamos o sistema claro o bastante para ser mantido, ampliado ou passado a outra equipe."
       }
     },
     "oursTitle": "O que assumimos",
@@ -202,20 +202,20 @@
     ],
     "yours": [
       "Acesso a quem conhece a operação.",
-      "Decisões quando o negócio precisa escolher.",
-      "O contexto que não aparece sozinho num documento."
+      "Decisão quando o negócio precisa escolher.",
+      "O contexto que não aparece sozinho em um documento."
     ],
-    "fitTitle": "Onde isso se encaixa",
-    "fitText": "A LF DevLabs assume software sob medida, produtos e os sistemas ao redor deles. Um trabalho adequado é um produto, um sistema, uma integração ou um fluxo — engenharia para uma empresa que precisa que o software caiba no trabalho."
+    "fitTitle": "Quando faz sentido",
+    "fitText": "A LF DevLabs assume software sob medida, produtos web e mobile, integrações e fluxos de trabalho. O projeto adequado é aquele em que o software precisa acompanhar o jeito como a empresa funciona."
   },
   "AboutPage": {
     "metaTitle": "Sobre",
-    "metaDescription": "A LF DevLabs é uma prática de engenharia de software do Brasil, para empresas no país e no exterior.",
+    "metaDescription": "A LF DevLabs é uma empresa de engenharia de software do Brasil. Desenvolve software sob medida para empresas no país e no exterior.",
     "eyebrow": "Sobre",
-    "title": "Uma prática de engenharia de software.",
+    "title": "Uma empresa de engenharia de software.",
     "titleAccent": "Do Brasil, para um mercado mais amplo.",
-    "description": "A LF DevLabs existe para transformar uma necessidade de negócio em software que a empresa possa ter como seu. O trabalho é próximo, técnico e pensado para durar além do primeiro lançamento.",
-    "factsTitle": "A prática",
+    "description": "A LF DevLabs transforma uma necessidade de negócio em software que a empresa pode operar e manter. O trabalho é técnico, direto e pensado para durar além da primeira entrega.",
+    "factsTitle": "A empresa",
     "facts": {
       "name": { "label": "Nome", "value": "LF DevLabs" },
       "mark": { "label": "Marca", "value": "LFDevLabs" },
@@ -224,56 +224,56 @@
       "market": { "label": "Mercado", "value": "Brasil e internacional" },
       "languages": { "label": "Idiomas", "value": "Inglês e português brasileiro" }
     },
-    "storyTitle": "Como vemos o trabalho",
+    "storyTitle": "Como trabalhamos",
     "story": [
-      "A LF DevLabs é uma prática de engenharia de software do Brasil. O trabalho é para empresas do país e para empresas de outros lugares que precisam do mesmo cuidado: software desenhado para uma operação real e construído para poder ser mantido.",
-      "O nome na marca é LFDevLabs. A prática é LF DevLabs. A frase que acompanha a marca permanece em inglês: Engineering the future. Este site é escrito primeiro em inglês, com português brasileiro em todas as páginas.",
-      "Trabalhamos com quem é dono do problema. Não há um catálogo de pacotes nem a afirmação de que um único formato serve para toda empresa. Segurança, clareza e a vida do software depois do lançamento fazem parte da engenharia."
+      "A LF DevLabs é uma empresa de engenharia de software do Brasil. Atendemos empresas do país e do exterior que precisam de software sob medida: sistemas desenhados para uma operação real e construídos para poderem ser mantidos.",
+      "O nome na marca é LFDevLabs. A empresa é LF DevLabs. A frase que acompanha a marca permanece em inglês: Engineering the future. Este site é escrito primeiro em inglês, com português brasileiro em todas as páginas.",
+      "Trabalhamos com quem responde pelo problema. Não há um catálogo de pacotes, nem a promessa de que um único formato serve para toda empresa. Segurança, clareza e a vida do software depois do lançamento fazem parte da engenharia."
     ],
-    "contact": "A LF DevLabs atende empresas no Brasil e no exterior. Uma conversa pode começar no WhatsApp, por e-mail ou pelo perfil do fundador no Upwork.",
+    "contact": "A LF DevLabs atende empresas no Brasil e no exterior. A conversa pode começar no WhatsApp, por e-mail ou pelo perfil do fundador no Upwork.",
     "founder": "Esse perfil do Upwork é do fundador. É a referência profissional dele para clientes internacionais, não uma conta de agência da LF DevLabs.",
     "upworkCta": "Encontre-me no Upwork",
-    "principlesTitle": "O que orienta a engenharia",
-    "principlesDescription": "Quatro compromissos que acompanham o trabalho.",
+    "principlesTitle": "O que orienta o trabalho",
+    "principlesDescription": "Quatro compromissos que valem em todo projeto.",
     "principles": {
       "problem": {
-        "title": "O problema conduz",
-        "description": "Uma abordagem é escolhida porque serve à operação, não porque está na moda."
+        "title": "O negócio vem primeiro",
+        "description": "A solução é escolhida porque serve à operação, não porque está na moda."
       },
       "ownership": {
-        "title": "O resultado pode ser de quem o usa",
-        "description": "O que construímos deve continuar compreensível quando não estamos na sala."
+        "title": "O resultado fica com a empresa",
+        "description": "O que desenvolvemos precisa continuar compreensível quando não estamos na sala."
       },
       "security": {
-        "title": "Segurança faz parte do trabalho",
+        "title": "Segurança faz parte da construção",
         "description": "Acesso, dados e entrega recebem a mesma atenção que a funcionalidade."
       },
       "horizon": {
-        "title": "O horizonte é longo",
-        "description": "Projetamos o próximo lançamento e os que precisarão vir depois dele."
+        "title": "Pensado para o que vem depois",
+        "description": "Projetamos esta entrega e as que precisarão vir em seguida."
       }
     }
   },
   "ContactPage": {
     "metaTitle": "Contato",
-    "metaDescription": "Fale com a LF DevLabs pelo WhatsApp, por e-mail ou pelo perfil profissional do fundador no Upwork.",
+    "metaDescription": "Comece uma conversa com a LF DevLabs pelo WhatsApp, por e-mail ou pelo perfil profissional do fundador no Upwork.",
     "eyebrow": "Contato",
-    "title": "Comece pelo canal que couber.",
-    "titleAccent": "Do Brasil, para fora.",
-    "description": "A LF DevLabs é uma prática brasileira de engenharia de software para empresas do país e do exterior. O preço é definido em cada projeto.",
+    "title": "Conte o que o negócio precisa.",
+    "titleAccent": "A conversa pode começar por aqui.",
+    "description": "A LF DevLabs atende empresas no Brasil e no exterior. Fale sobre a operação e sobre o que o software precisa mudar. O valor é definido em cada projeto.",
     "whatsappTitle": "WhatsApp",
-    "whatsappText": "Uma conversa direta sobre o problema que precisa de software.",
+    "whatsappText": "Uma conversa direta sobre o problema e sobre se este é o projeto certo para a LF DevLabs.",
     "emailTitle": "E-mail",
     "emailText": "Escreva com o contexto da operação e com o que um resultado útil mudaria.",
     "upworkTitle": "Upwork",
-    "upworkText": "O perfil profissional do próprio fundador, para quem prefere começar por lá. Não é uma conta de agência da LF DevLabs.",
+    "upworkText": "O perfil profissional do fundador, para quem prefere começar por lá. Não é uma conta de agência da LF DevLabs.",
     "upworkCta": "Encontre-me no Upwork",
     "upworkRules": "Quando a conversa começa no Upwork, mensagens, contrato e pagamento permanecem na plataforma."
   },
   "Experience": {
     "eyebrow": "Experiência",
     "title": "Experiência profissional selecionada",
-    "description": "Projetos dos quais o fundador participou profissionalmente. Eles não são apresentados como entregas feitas integralmente pela LF DevLabs.",
+    "description": "Projetos dos quais o fundador participou profissionalmente. Não são apresentados como trabalho feito inteiramente pela LF DevLabs.",
     "segment": "Segmento",
     "technologies": "Tecnologias",
     "responsibilities": "Responsabilidades",

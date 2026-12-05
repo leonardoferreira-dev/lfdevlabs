@@ -1,14 +1,14 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import styled from 'styled-components';
 
 import { BrandLogo } from '@/components/brand-logo/brand-logo';
 import { ExternalLink } from '@/components/external-link/external-link';
 import { UpworkLogo } from '@/components/upwork-logo/upwork-logo';
 import { Container } from '@/styles/primitives';
-import { Link } from '@/i18n/navigation';
-import { mainNav, siteConfig } from '@/utils/site';
+import { onSectionClick } from '@/utils/section-scroll';
+import { mainNav, sectionHref, siteConfig } from '@/utils/site';
 
 const Footer = styled.footer`
   border-top: 1px solid ${({ theme }) => theme.colors.border};
@@ -67,7 +67,7 @@ const Nav = styled.nav`
   gap: 0.35rem;
 `;
 
-const NavLink = styled(Link)`
+const NavLink = styled.a`
   display: inline-flex;
   align-items: center;
   min-height: 2.25rem;
@@ -115,6 +115,7 @@ const Bottom = styled.div`
 
 export function SiteFooter() {
   const t = useTranslations('Footer');
+  const locale = useLocale();
   const year = new Date().getFullYear();
 
   return (
@@ -133,7 +134,11 @@ export function SiteFooter() {
           </div>
           <Nav aria-label={t('navigate')}>
             {mainNav.map((item) => (
-              <NavLink key={item.href} href={item.href}>
+              <NavLink
+                key={item.id}
+                href={sectionHref(locale, item.id)}
+                onClick={onSectionClick}
+              >
                 {t(item.key)}
               </NavLink>
             ))}

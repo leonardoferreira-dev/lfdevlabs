@@ -206,7 +206,7 @@ export const Entry = styled.article`
   padding-block: 2.6rem;
   border-top: 1px solid ${({ theme }) => theme.colors.border};
 
-  h2 {
+  h3 {
     margin: 0;
     font-size: clamp(1.35rem, 2vw, 1.6rem);
     font-weight: 540;
@@ -224,7 +224,7 @@ export const EntryBody = styled.div`
   display: grid;
   gap: 1.35rem;
 
-  h3 {
+  h4 {
     margin: 0 0 0.35rem;
     color: ${({ theme }) => theme.colors.textSecondary};
     font-family: ${({ theme }) => theme.fonts.mono};

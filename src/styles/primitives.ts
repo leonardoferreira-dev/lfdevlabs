@@ -106,8 +106,32 @@ export const SecondaryLink = styled(Link)`
   }
 `;
 
+export const PrimaryAnchor = styled.a`
+  ${linkBase}
+  border: 1px solid transparent;
+  border-radius: ${({ theme }) => theme.radii.sm};
+  color: #ffffff;
+  background: ${({ theme }) => theme.colors.primary};
+
+  &:hover {
+    background: ${({ theme }) => theme.colors.primaryHover};
+  }
+`;
+
+export const SecondaryAnchor = styled.a`
+  ${linkBase}
+  border: 1px solid ${({ theme }) => theme.colors.borderStrong};
+  border-radius: ${({ theme }) => theme.radii.sm};
+  color: ${({ theme }) => theme.colors.textPrimary};
+  background: transparent;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.32);
+  }
+`;
+
 export const Section = styled.section`
-  padding-block: clamp(4.25rem, 7vw, 6.5rem);
+  padding-block: clamp(3.5rem, 6vw, 5.25rem);
   border-top: 1px solid ${({ theme }) => theme.colors.border};
 `;
 
@@ -124,6 +148,10 @@ export const SectionHeading = styled.div`
     font-weight: 530;
     letter-spacing: -0.045em;
     line-height: 1.12;
+  }
+
+  h2 span {
+    color: ${({ theme }) => theme.colors.textSecondary};
   }
 
   p {

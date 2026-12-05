@@ -2,7 +2,7 @@
 
 Institutional website for LF DevLabs, a Brazilian software engineering practice for clients in Brazil and abroad. The official domain is [https://lfdevlabs.com](https://lfdevlabs.com). The slogan is “Engineering the future.”
 
-The public site has Home, Services, Approach, About, and Contact. English is the default language at `/`. Brazilian Portuguese is available at `/pt-BR`.
+The public site is one continuous page: Home, Services, Approach, About, and Contact. English is the default language at `/`. Brazilian Portuguese is available at `/pt-BR`. Navigation uses the anchors `#services`, `#approach`, `#about`, and `#contact`. The former paths redirect to those anchors.
 
 Official contact channels live in `src/utils/site.ts`:
 

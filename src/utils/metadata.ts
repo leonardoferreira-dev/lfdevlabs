@@ -51,6 +51,6 @@ export const organizationJsonLd = {
   slogan: siteConfig.slogan,
   email: siteConfig.email,
   description:
-    'Software engineering practice from Brazil, working with companies nationally and internationally.',
+    'Software engineering company from Brazil. Custom software, web and mobile applications, and integrations for companies in Brazil and abroad.',
   knowsLanguage: [...siteConfig.languages],
 } as const;

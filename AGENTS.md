@@ -30,6 +30,7 @@ Oferta Play, SPB e Agroger são projetos dos quais o fundador participou profiss
 
 - Use Next.js App Router, TypeScript estrito, Styled Components, Motion, Lucide React e next-intl. Não adicione Tailwind CSS.
 - No Next.js 16, o encaminhamento de locale fica em `src/proxy.ts`. Não recrie `middleware.ts`.
+- O site público é uma página contínua: hero, serviços, método, sobre e contato. A navegação usa `#services`, `#approach`, `#about` e `#contact`. As rotas antigas redirecionam para essas âncoras.
 - Use npm e mantenha o `package-lock.json`. Antes de atualizar dependências, confira engines e peer dependencies; não contorne conflitos com `--legacy-peer-deps`.
 - `src/app`: rotas, layouts e metadata; `src/components`: elementos reutilizáveis e providers; `src/sections`: blocos de página.
 - `src/styles`: tema, estilos globais e registry SSR; `src/hooks`: hooks reutilizáveis, atualmente reservado; `src/utils`: funções puras e configuração compartilhada.

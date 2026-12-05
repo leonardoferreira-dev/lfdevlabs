@@ -1,17 +1,30 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import styled from 'styled-components';
 
-import { PageHero, Prose, Quad, Step, Two } from '@/styles/editorial';
-import {
-  Container,
-  Display,
-  Eyebrow,
-  IndexLabel,
-  Lede,
-  Section,
-  SectionHeading,
-} from '@/styles/primitives';
+import { Prose, Quad, Step, Two } from '@/styles/editorial';
+import { Container, IndexLabel, Section, SectionHeading } from '@/styles/primitives';
+
+const Sequence = styled.div`
+  margin-bottom: 1.75rem;
+
+  h3 {
+    margin: 0 0 0.45rem;
+    color: ${({ theme }) => theme.colors.textSecondary};
+    font-family: ${({ theme }) => theme.fonts.mono};
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  p {
+    margin: 0;
+    max-width: 38rem;
+    color: ${({ theme }) => theme.colors.textSecondary};
+    line-height: 1.65;
+  }
+`;
 
 const steps = ['understand', 'shape', 'build', 'remain'] as const;
 
@@ -26,22 +39,19 @@ export function ApproachSection() {
   const yours = lines(t.raw('yours'));
 
   return (
-    <main id="main-content" tabIndex={-1}>
-      <Container>
-        <PageHero>
-          <Eyebrow>{t('eyebrow')}</Eyebrow>
-          <Display>
-            {t('title')} <span>{t('titleAccent')}</span>
-          </Display>
-          <Lede>{t('description')}</Lede>
-        </PageHero>
-      </Container>
-      <Section aria-labelledby="sequence-title">
+    <section id="approach" aria-labelledby="approach-title">
+      <Section>
         <Container>
           <SectionHeading>
-            <h2 id="sequence-title">{t('stepsTitle')}</h2>
-            <p>{t('stepsDescription')}</p>
+            <h2 id="approach-title">
+              {t('title')} <span>{t('titleAccent')}</span>
+            </h2>
+            <p>{t('description')}</p>
           </SectionHeading>
+          <Sequence>
+            <h3 id="sequence-title">{t('stepsTitle')}</h3>
+            <p>{t('stepsDescription')}</p>
+          </Sequence>
           <Quad>
             {steps.map((key, index) => (
               <Step key={key}>
@@ -85,6 +95,6 @@ export function ApproachSection() {
           </Prose>
         </Container>
       </Section>
-    </main>
+    </section>
   );
 }

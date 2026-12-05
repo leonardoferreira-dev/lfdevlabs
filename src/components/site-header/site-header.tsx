@@ -1,13 +1,14 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import styled from 'styled-components';
 
 import { BrandLogo } from '@/components/brand-logo/brand-logo';
 import { LanguageSwitcher } from '@/components/language-switcher/language-switcher';
+import { useActiveSection } from '@/hooks/use-active-section';
 import { Container } from '@/styles/primitives';
-import { Link, usePathname } from '@/i18n/navigation';
-import { mainNav } from '@/utils/site';
+import { onSectionClick } from '@/utils/section-scroll';
+import { mainNav, sectionHref } from '@/utils/site';
 
 const Header = styled.header`
   position: sticky;
@@ -31,7 +32,7 @@ const Inner = styled(Container)`
   }
 `;
 
-const Brand = styled(Link)`
+const Brand = styled.a`
   display: flex;
   flex-shrink: 0;
   align-items: center;
@@ -72,7 +73,7 @@ const Nav = styled.nav`
   }
 `;
 
-const NavLink = styled(Link)`
+const NavLink = styled.a`
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -86,11 +87,11 @@ const NavLink = styled(Link)`
     color: ${({ theme }) => theme.colors.textPrimary};
   }
 
-  &[aria-current='page'] {
+  &[aria-current='true'] {
     color: ${({ theme }) => theme.colors.textPrimary};
   }
 
-  &[aria-current='page']::after {
+  &[aria-current='true']::after {
     content: '';
     position: absolute;
     right: 0;
@@ -123,22 +124,24 @@ const SkipLink = styled.a`
 
 export function SiteHeader() {
   const t = useTranslations('Header');
-  const pathname = usePathname();
+  const locale = useLocale();
+  const active = useActiveSection();
 
   return (
-    <Header>
+    <Header id="top">
       <SkipLink href="#main-content">{t('skipToContent')}</SkipLink>
       <Inner>
-        <Brand href="/" aria-label={t('home')}>
+        <Brand href={sectionHref(locale)} aria-label={t('home')} onClick={onSectionClick}>
           <DesktopLogo />
           <MobileLogo variant="symbol" height="2.15rem" />
         </Brand>
         <Nav aria-label={t('primary')}>
           {mainNav.map((item) => (
             <NavLink
-              key={item.href}
-              href={item.href}
-              aria-current={pathname === item.href ? 'page' : undefined}
+              key={item.id}
+              href={sectionHref(locale, item.id)}
+              aria-current={active === item.id ? 'true' : undefined}
+              onClick={onSectionClick}
             >
               {t(item.key)}
             </NavLink>

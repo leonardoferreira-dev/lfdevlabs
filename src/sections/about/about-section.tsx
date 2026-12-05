@@ -5,15 +5,8 @@ import styled from 'styled-components';
 
 import { UpworkLink } from '@/components/upwork-link/upwork-link';
 import { ExperienceSection } from '@/sections/experience/experience-section';
-import { Column, Columns, PageHero, Prose, Rail } from '@/styles/editorial';
-import {
-  Container,
-  Display,
-  Eyebrow,
-  Lede,
-  Section,
-  SectionHeading,
-} from '@/styles/primitives';
+import { Column, Columns, Prose, Rail } from '@/styles/editorial';
+import { Container, Section, SectionHeading } from '@/styles/primitives';
 
 const PrincipleGrid = styled(Columns)`
   grid-template-columns: 1fr 1fr;
@@ -36,24 +29,25 @@ export function AboutSection() {
   const story = paragraphs(t.raw('story'));
 
   return (
-    <main id="main-content" tabIndex={-1}>
-      <Container>
-        <PageHero>
-          <Eyebrow>{t('eyebrow')}</Eyebrow>
-          <Display>
-            {t('title')} <span>{t('titleAccent')}</span>
-          </Display>
-          <Lede>{t('description')}</Lede>
-        </PageHero>
-        <Rail $columns={3}>
-          {facts.map((key) => (
-            <div key={key}>
-              <dt>{t(`facts.${key}.label`)}</dt>
-              <dd>{t(`facts.${key}.value`)}</dd>
-            </div>
-          ))}
-        </Rail>
-      </Container>
+    <section id="about" aria-labelledby="about-title">
+      <Section>
+        <Container>
+          <SectionHeading>
+            <h2 id="about-title">
+              {t('title')} <span>{t('titleAccent')}</span>
+            </h2>
+            <p>{t('description')}</p>
+          </SectionHeading>
+          <Rail $columns={3}>
+            {facts.map((key) => (
+              <div key={key}>
+                <dt>{t(`facts.${key}.label`)}</dt>
+                <dd>{t(`facts.${key}.value`)}</dd>
+              </div>
+            ))}
+          </Rail>
+        </Container>
+      </Section>
       <Section aria-labelledby="story-title">
         <Container>
           <SectionHeading>
@@ -86,6 +80,6 @@ export function AboutSection() {
           </PrincipleGrid>
         </Container>
       </Section>
-    </main>
+    </section>
   );
 }

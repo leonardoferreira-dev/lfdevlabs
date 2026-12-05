@@ -1,63 +1,43 @@
 'use client';
 
-import {
-  AppWindow,
-  Blocks,
-  Code2,
-  Cpu,
-  Globe2,
-  Smartphone,
-  Workflow,
-} from 'lucide-react';
+import { Globe2 } from 'lucide-react';
 import { motion } from 'motion/react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 import { BrandLogo } from '@/components/brand-logo/brand-logo';
 import {
-  Columns,
   Column,
+  Columns,
   HeroBlock,
   HeroVisual,
-  Quad,
+  Pull,
   Rail,
   Reach,
-  ServiceItem,
-  ServiceList,
   Split,
-  Step,
-  Pull,
 } from '@/styles/editorial';
 import {
   Actions,
   Container,
   Display,
   Eyebrow,
-  IndexLabel,
   Lede,
-  PrimaryLink,
-  SecondaryLink,
+  PrimaryAnchor,
+  SecondaryAnchor,
   Section,
   SectionHeading,
 } from '@/styles/primitives';
-
-const services = [
-  { key: 'custom', icon: Code2 },
-  { key: 'mobile', icon: Smartphone },
-  { key: 'web', icon: AppWindow },
-  { key: 'integrations', icon: Blocks },
-  { key: 'automation', icon: Workflow },
-  { key: 'ai', icon: Cpu },
-] as const;
+import { onSectionClick } from '@/utils/section-scroll';
+import { sectionHref } from '@/utils/site';
 
 const specs = ['practice', 'origin', 'market', 'focus'] as const;
 const outcomes = ['clarity', 'fit', 'continuity'] as const;
-const steps = ['understand', 'shape', 'build', 'remain'] as const;
 
 export function HomeSection() {
   const t = useTranslations('Home');
+  const locale = useLocale();
 
   return (
-    <main id="main-content" tabIndex={-1}>
+    <>
       <Container>
         <HeroBlock>
           <Split>
@@ -72,8 +52,18 @@ export function HomeSection() {
               </Display>
               <Lede>{t('description')}</Lede>
               <Actions>
-                <PrimaryLink href="/services">{t('primaryCta')}</PrimaryLink>
-                <SecondaryLink href="/approach">{t('secondaryCta')}</SecondaryLink>
+                <PrimaryAnchor
+                  href={sectionHref(locale, 'services')}
+                  onClick={onSectionClick}
+                >
+                  {t('primaryCta')}
+                </PrimaryAnchor>
+                <SecondaryAnchor
+                  href={sectionHref(locale, 'approach')}
+                  onClick={onSectionClick}
+                >
+                  {t('secondaryCta')}
+                </SecondaryAnchor>
               </Actions>
               <Reach>
                 <Globe2 size={15} aria-hidden="true" />
@@ -110,46 +100,6 @@ export function HomeSection() {
           </Columns>
         </Container>
       </Section>
-      <Section id="services" aria-labelledby="services-title">
-        <Container>
-          <SectionHeading>
-            <h2 id="services-title">{t('servicesTitle')}</h2>
-            <p>{t('servicesDescription')}</p>
-          </SectionHeading>
-          <ServiceList>
-            {services.map(({ key, icon: Icon }) => (
-              <ServiceItem key={key}>
-                <Icon size={22} aria-hidden="true" />
-                <h3>{t(`services.${key}.title`)}</h3>
-                <p>{t(`services.${key}.description`)}</p>
-              </ServiceItem>
-            ))}
-          </ServiceList>
-          <Actions>
-            <SecondaryLink href="/services">{t('primaryCta')}</SecondaryLink>
-          </Actions>
-        </Container>
-      </Section>
-      <Section aria-labelledby="method-title">
-        <Container>
-          <SectionHeading>
-            <h2 id="method-title">{t('methodTitle')}</h2>
-            <p>{t('methodDescription')}</p>
-          </SectionHeading>
-          <Quad>
-            {steps.map((key, index) => (
-              <Step key={key}>
-                <IndexLabel>{String(index + 1).padStart(2, '0')}</IndexLabel>
-                <h3>{t(`steps.${key}.title`)}</h3>
-                <p>{t(`steps.${key}.description`)}</p>
-              </Step>
-            ))}
-          </Quad>
-          <Actions>
-            <SecondaryLink href="/approach">{t('methodCta')}</SecondaryLink>
-          </Actions>
-        </Container>
-      </Section>
       <Section aria-labelledby="close-title">
         <Container>
           <Pull>
@@ -160,10 +110,15 @@ export function HomeSection() {
             <p>{t('closeText')}</p>
           </SectionHeading>
           <Actions>
-            <PrimaryLink href="/approach">{t('closeCta')}</PrimaryLink>
+            <PrimaryAnchor
+              href={sectionHref(locale, 'approach')}
+              onClick={onSectionClick}
+            >
+              {t('closeCta')}
+            </PrimaryAnchor>
           </Actions>
         </Container>
       </Section>
-    </main>
+    </>
   );
 }

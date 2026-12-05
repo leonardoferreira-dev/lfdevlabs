@@ -5,8 +5,7 @@ import styled from 'styled-components';
 
 import { ExternalLink } from '@/components/external-link/external-link';
 import { UpworkLink } from '@/components/upwork-link/upwork-link';
-import { PageHero } from '@/styles/editorial';
-import { Container, Display, Eyebrow, IndexLabel, Lede } from '@/styles/primitives';
+import { Container, IndexLabel, Section, SectionHeading } from '@/styles/primitives';
 import { siteConfig } from '@/utils/site';
 
 const List = styled.ol`
@@ -68,15 +67,14 @@ export function ContactSection() {
   const t = useTranslations('ContactPage');
 
   return (
-    <main id="main-content" tabIndex={-1}>
+    <Section id="contact" aria-labelledby="contact-title">
       <Container>
-        <PageHero>
-          <Eyebrow>{t('eyebrow')}</Eyebrow>
-          <Display>
+        <SectionHeading>
+          <h2 id="contact-title">
             {t('title')} <span>{t('titleAccent')}</span>
-          </Display>
-          <Lede>{t('description')}</Lede>
-        </PageHero>
+          </h2>
+          <p>{t('description')}</p>
+        </SectionHeading>
         <List>
           <Item>
             <div>
@@ -113,6 +111,6 @@ export function ContactSection() {
           </Item>
         </List>
       </Container>
-    </main>
+    </Section>
   );
 }

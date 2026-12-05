@@ -10,7 +10,7 @@ export const GlobalStyles = createGlobalStyle`
   html {
     color-scheme: dark;
     scroll-behavior: smooth;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: var(--header-offset, 9.5rem);
   }
 
   body {

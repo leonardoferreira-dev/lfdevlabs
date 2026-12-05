@@ -12,13 +12,18 @@ export const siteConfig = {
 } as const;
 
 export const mainNav = [
-  { href: '/services', key: 'services' },
-  { href: '/approach', key: 'approach' },
-  { href: '/about', key: 'about' },
-  { href: '/contact', key: 'contact' },
+  { id: 'services', key: 'services' },
+  { id: 'approach', key: 'approach' },
+  { id: 'about', key: 'about' },
+  { id: 'contact', key: 'contact' },
 ] as const;
 
-export type MainNavHref = (typeof mainNav)[number]['href'];
+export type SectionId = (typeof mainNav)[number]['id'];
+
+export function sectionHref(locale: string, id: SectionId | 'top' = 'top') {
+  const base = locale === 'pt-BR' ? '/pt-BR' : '/';
+  return `${base}#${id}`;
+}
 
 export const contactChannels = [
   { id: 'whatsapp', href: siteConfig.whatsapp },
