@@ -1,0 +1,153 @@
+'use client';
+
+import { useTranslations } from 'next-intl';
+import styled from 'styled-components';
+
+import { BrandLogo } from '@/components/brand-logo/brand-logo';
+import { LanguageSwitcher } from '@/components/language-switcher/language-switcher';
+import { Container } from '@/styles/primitives';
+import { Link, usePathname } from '@/i18n/navigation';
+import { mainNav } from '@/utils/site';
+
+const Header = styled.header`
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  border-bottom: 1px solid ${({ theme }) => theme.colors.border};
+  background: rgba(12, 13, 20, 0.82);
+  backdrop-filter: blur(16px);
+`;
+
+const Inner = styled(Container)`
+  display: flex;
+  align-items: center;
+  gap: 1.5rem 2rem;
+  min-height: 4.75rem;
+
+  @media (max-width: ${({ theme }) => theme.layout.header}) {
+    flex-wrap: wrap;
+    min-height: 0;
+    padding-block: 0.85rem 0.35rem;
+  }
+`;
+
+const Brand = styled(Link)`
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: none;
+`;
+
+const DesktopLogo = styled(BrandLogo)`
+  @media (max-width: 640px) {
+    && {
+      display: none;
+    }
+  }
+`;
+
+const MobileLogo = styled(BrandLogo)`
+  && {
+    display: none;
+  }
+
+  @media (max-width: 640px) {
+    && {
+      display: block;
+    }
+  }
+`;
+
+const Nav = styled.nav`
+  display: flex;
+  align-items: center;
+  gap: 0.25rem 1.35rem;
+
+  @media (max-width: ${({ theme }) => theme.layout.header}) {
+    order: 3;
+    flex-basis: 100%;
+    gap: 0.15rem 1.1rem;
+    padding-block: 0.15rem 0.55rem;
+  }
+`;
+
+const NavLink = styled(Link)`
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  color: ${({ theme }) => theme.colors.textSecondary};
+  font-size: 0.875rem;
+  text-decoration: none;
+  transition: color 160ms ease;
+
+  &:hover {
+    color: ${({ theme }) => theme.colors.textPrimary};
+  }
+
+  &[aria-current='page'] {
+    color: ${({ theme }) => theme.colors.textPrimary};
+  }
+
+  &[aria-current='page']::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0.45rem;
+    left: 0;
+    height: 1px;
+    background: currentColor;
+  }
+`;
+
+const Tools = styled.div`
+  margin-left: auto;
+`;
+
+const SkipLink = styled.a`
+  position: absolute;
+  z-index: 30;
+  top: 0.5rem;
+  left: 1rem;
+  padding: 0.75rem 1rem;
+  transform: translateY(-200%);
+  color: #ffffff;
+  background: ${({ theme }) => theme.colors.primary};
+  text-decoration: none;
+
+  &:focus {
+    transform: translateY(0);
+  }
+`;
+
+export function SiteHeader() {
+  const t = useTranslations('Header');
+  const pathname = usePathname();
+
+  return (
+    <Header>
+      <SkipLink href="#main-content">{t('skipToContent')}</SkipLink>
+      <Inner>
+        <Brand href="/" aria-label={t('home')}>
+          <DesktopLogo />
+          <MobileLogo variant="symbol" height="2.15rem" />
+        </Brand>
+        <Nav aria-label={t('primary')}>
+          {mainNav.map((item) => (
+            <NavLink
+              key={item.href}
+              href={item.href}
+              aria-current={pathname === item.href ? 'page' : undefined}
+            >
+              {t(item.key)}
+            </NavLink>
+          ))}
+        </Nav>
+        <Tools>
+          <LanguageSwitcher />
+        </Tools>
+      </Inner>
+    </Header>
+  );
+}

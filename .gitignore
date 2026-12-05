@@ -1,0 +1,38 @@
+# Dependencies
+/node_modules/
+
+# Next.js and build output
+/.next/
+/out/
+/dist/
+/build/
+/coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local configuration and secrets
+.env*
+!.env.example
+/.vercel/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, temporary files, and editor state
+*.log
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+/.idea/
+
+# macOS and Windows
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db

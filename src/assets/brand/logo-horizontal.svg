@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 247" fill="none">
+  <path d="M0 12H63V174H132V247H0Z" fill="#FFFFFF" />
+  <rect x="200" y="0" width="113" height="74" fill="#2563EB" />
+  <rect x="132" y="74" width="68" height="100" fill="#00A5E8" />
+  <rect x="200" y="108" width="71" height="66" fill="#8B5CF6" />
+  <rect x="132" y="174" width="71" height="73" fill="#8B5CF6" />
+  <text
+    x="390"
+    y="158"
+    fill="#FFFFFF"
+    font-family="Inter, Helvetica Neue, Arial, sans-serif"
+    font-size="92"
+    font-weight="600"
+    letter-spacing="-3"
+  >
+    LF<tspan fill="#8B5CF6">DevLabs</tspan>
+  </text>
+  <text
+    x="548"
+    y="196"
+    fill="#A1A1AA"
+    font-family="Inter, Helvetica Neue, Arial, sans-serif"
+    font-size="15"
+    font-weight="500"
+    letter-spacing="4.5"
+  >
+    ENGINEERING THE FUTURE.
+  </text>
+</svg>

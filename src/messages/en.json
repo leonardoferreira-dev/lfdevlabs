@@ -1,0 +1,289 @@
+{
+  "Metadata": {
+    "title": "LF DevLabs — Software engineering",
+    "description": "LF DevLabs designs and builds custom software, mobile applications, web systems, integrations, automation and practical AI for companies in Brazil and abroad."
+  },
+  "LanguageSwitcher": {
+    "label": "Select language",
+    "english": "Read in English",
+    "portuguese": "Read in Brazilian Portuguese",
+    "englishShort": "EN",
+    "portugueseShort": "PT"
+  },
+  "Header": {
+    "home": "LF DevLabs home",
+    "services": "Services",
+    "approach": "Approach",
+    "about": "About",
+    "contact": "Contact",
+    "skipToContent": "Skip to content",
+    "primary": "Primary"
+  },
+  "Footer": {
+    "summary": "Software engineering from Brazil, for companies here and abroad.",
+    "navigate": "Navigate",
+    "services": "Services",
+    "approach": "Approach",
+    "about": "About",
+    "contact": "Contact",
+    "channels": "Contact",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "upwork": "Find me on Upwork",
+    "rights": "All rights reserved."
+  },
+  "Home": {
+    "eyebrow": "Software engineering",
+    "title": "Built around the problem.",
+    "titleAccent": "Engineered to last.",
+    "description": "LF DevLabs designs and builds software for companies that need more than a generic tool. Products, systems and the connections between them — shaped by the operation, and made to be understood after launch.",
+    "primaryCta": "Explore the services",
+    "secondaryCta": "See how we work",
+    "reach": "From Brazil. For companies here and abroad.",
+    "spec": {
+      "practice": { "label": "Practice", "value": "Software engineering" },
+      "origin": { "label": "Origin", "value": "Brazil" },
+      "market": { "label": "Market", "value": "National and international" },
+      "focus": { "label": "Focus", "value": "Products, systems, integration" }
+    },
+    "outcomesTitle": "What the work is for.",
+    "outcomesDescription": "The useful result is a business that can move with more clarity.",
+    "outcomes": {
+      "clarity": {
+        "title": "A path you can follow",
+        "description": "Scope, sequence and decisions stay visible while the software is being made."
+      },
+      "fit": {
+        "title": "Software that fits the work",
+        "description": "The operation is the brief. The system is built around it, not the other way around."
+      },
+      "continuity": {
+        "title": "A system that can continue",
+        "description": "Launch matters. So does the ability to maintain what was launched."
+      }
+    },
+    "servicesTitle": "Where the problem usually sits.",
+    "servicesDescription": "Six kinds of work. One criterion: what the business needs to be able to do.",
+    "services": {
+      "custom": {
+        "title": "Custom software",
+        "description": "When the operation has outgrown the tools it started with."
+      },
+      "mobile": {
+        "title": "Mobile applications",
+        "description": "When the product has to be with the person doing the work."
+      },
+      "web": {
+        "title": "Web systems",
+        "description": "When the day-to-day is still scattered across files and manual checks."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "description": "When the information stops at the edge of each system."
+      },
+      "automation": {
+        "title": "Automation",
+        "description": "When time goes to repetition someone should not have to remember."
+      },
+      "ai": {
+        "title": "Artificial intelligence",
+        "description": "When a model can take a real place in the workflow."
+      }
+    },
+    "methodTitle": "An engagement, in sequence.",
+    "methodDescription": "We start with the constraint. The technology is chosen after the problem is clear.",
+    "steps": {
+      "understand": {
+        "title": "Understand",
+        "description": "What is stuck, who feels it, and what a useful result would change."
+      },
+      "shape": {
+        "title": "Shape",
+        "description": "Scope, boundaries and the order in which the work should happen."
+      },
+      "build": {
+        "title": "Build",
+        "description": "Working software, in steps that can be followed."
+      },
+      "remain": {
+        "title": "Leave it able to last",
+        "description": "A system that can be maintained, extended or handed on."
+      }
+    },
+    "methodCta": "Read the approach",
+    "statement": "The technology is the means. The result is a business that can move with more clarity.",
+    "closeTitle": "When the next step is a real system.",
+    "closeText": "We take on work where the software has to fit a company. The way an engagement starts is part of the approach.",
+    "closeCta": "See how an engagement works"
+  },
+  "ServicesPage": {
+    "metaTitle": "Services",
+    "metaDescription": "Custom software, mobile applications, web systems, integrations, automation and practical AI — engineering shaped by the problem.",
+    "eyebrow": "Services",
+    "title": "Work shaped by the problem.",
+    "titleAccent": "Built for the operation.",
+    "description": "LF DevLabs designs and builds the software a company needs when a generic tool is no longer enough. Each engagement starts from the operation.",
+    "problem": "The problem",
+    "build": "What we build",
+    "result": "What changes",
+    "items": {
+      "custom": {
+        "title": "Custom software",
+        "problem": "The operation has outgrown spreadsheets, inboxes and products that were never designed for it.",
+        "build": "Software shaped around the process, the people who use it and the decisions they need to make.",
+        "result": "A system the company can run, explain and keep evolving."
+      },
+      "mobile": {
+        "title": "Mobile applications",
+        "problem": "The work happens away from a desk, and the product has to be there with the person.",
+        "build": "Mobile applications with a clear job, reliable behavior and an interface that respects the context of use.",
+        "result": "A product people can use where the work actually happens."
+      },
+      "web": {
+        "title": "Web systems",
+        "problem": "The business depends on processes that are still scattered across tabs, files and manual checks.",
+        "build": "Web applications and platforms that organize the work, the information and who is allowed to act on it.",
+        "result": "An operation that can be followed from one place."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "problem": "The information exists, but it stops at the boundary of each system.",
+        "build": "APIs and connections that carry data to the place where a decision or a next step depends on it.",
+        "result": "Fewer retyped facts, and fewer silent gaps between tools."
+      },
+      "automation": {
+        "title": "Automation",
+        "problem": "Time goes to repetition that a person should not have to remember.",
+        "build": "Workflows that take the repeatable path and leave the exceptions visible for someone to judge.",
+        "result": "More room for the work that needs attention."
+      },
+      "ai": {
+        "title": "Artificial intelligence",
+        "problem": "There is a task where language, classification or prediction could help — and a demonstration is not the same as a workflow.",
+        "build": "AI applied to a specific job, with a place in the process and a way to tell when it should not decide alone.",
+        "result": "A practical gain, inside the work people already do."
+      }
+    },
+    "note": "Interfaces, data, APIs, mobile, automation and applied AI are chosen for the problem. They are not collected as a list of badges."
+  },
+  "ApproachPage": {
+    "metaTitle": "Approach",
+    "metaDescription": "How an LF DevLabs engagement unfolds: understand the constraint, shape the solution, build it in the open and leave it able to last.",
+    "eyebrow": "Approach",
+    "title": "From the constraint to working software.",
+    "titleAccent": "In an order you can follow.",
+    "description": "An engagement is a sequence, not a package. We agree on the problem, the boundaries and the result before the build becomes the conversation.",
+    "stepsTitle": "The sequence",
+    "stepsDescription": "Four movements. The detail changes with the company. The order does not.",
+    "steps": {
+      "understand": {
+        "title": "Understand the constraint",
+        "description": "We start with the operation: what is stuck, who feels it, what cannot change and what a good outcome looks like. The technology comes after that picture is clear."
+      },
+      "shape": {
+        "title": "Shape the solution",
+        "description": "We define the scope, the boundaries and the sequence. You see what will be built, what will wait and what we need from the people who know the work."
+      },
+      "build": {
+        "title": "Build it in the open",
+        "description": "The work arrives as working software, in steps you can follow. Decisions stay explicit, so the result does not depend on a conversation nobody wrote down."
+      },
+      "remain": {
+        "title": "Leave it able to last",
+        "description": "A release is not the end of the responsibility. We leave the system understandable, so it can be maintained, extended or handed to another team."
+      }
+    },
+    "oursTitle": "What we take on",
+    "yoursTitle": "What we need from you",
+    "ours": [
+      "The engineering of the solution.",
+      "The quality of what is delivered.",
+      "A clear account of risk, sequence and what is still open."
+    ],
+    "yours": [
+      "Access to the people who know the operation.",
+      "Decisions when the business has to choose.",
+      "The context that never appears in a document on its own."
+    ],
+    "fitTitle": "Where this fits",
+    "fitText": "LF DevLabs takes on custom software, products and the systems around them. A fitting engagement is a product, a system, an integration or a workflow — engineering for a company that needs the software to fit the work."
+  },
+  "AboutPage": {
+    "metaTitle": "About",
+    "metaDescription": "LF DevLabs is a software engineering practice from Brazil, working with companies nationally and internationally.",
+    "eyebrow": "About",
+    "title": "A practice of software engineering.",
+    "titleAccent": "From Brazil, for a wider market.",
+    "description": "LF DevLabs exists to turn a business need into software that a company can own. The work is personal, technical and meant to last longer than the first release.",
+    "factsTitle": "The practice",
+    "facts": {
+      "name": { "label": "Name", "value": "LF DevLabs" },
+      "mark": { "label": "Mark", "value": "LFDevLabs" },
+      "domain": { "label": "Domain", "value": "lfdevlabs.com" },
+      "origin": { "label": "Origin", "value": "Brazil" },
+      "market": { "label": "Market", "value": "Brazil and international" },
+      "languages": { "label": "Languages", "value": "English and Brazilian Portuguese" }
+    },
+    "storyTitle": "How we see the work",
+    "story": [
+      "LF DevLabs is a software engineering practice from Brazil. The work is for companies in the country and for companies elsewhere that need the same care: software designed for a real operation and built so it can be maintained.",
+      "The name on the mark is LFDevLabs. The practice is LF DevLabs. The line that travels with the mark stays in English: Engineering the future. This site is written in English first, with Brazilian Portuguese on every page.",
+      "We work with the people who own the problem. There is no catalog of packages and no claim that one shape of project fits every company. Security, clarity and the life of the software after launch are part of the engineering."
+    ],
+    "contact": "LF DevLabs works with companies in Brazil and abroad. A conversation can start on WhatsApp, by email, or through the founder's profile on Upwork.",
+    "founder": "That Upwork profile belongs to the founder. It is his professional reference for international clients, not an agency account of LF DevLabs.",
+    "upworkCta": "Find me on Upwork",
+    "principlesTitle": "What guides the engineering",
+    "principlesDescription": "Four commitments that stay with the work.",
+    "principles": {
+      "problem": {
+        "title": "The problem leads",
+        "description": "An approach is chosen because it serves the operation, not because it is fashionable."
+      },
+      "ownership": {
+        "title": "The result can be owned",
+        "description": "What we build should remain understandable when we are not in the room."
+      },
+      "security": {
+        "title": "Security is part of the work",
+        "description": "Access, data and delivery receive the same attention as the feature itself."
+      },
+      "horizon": {
+        "title": "The horizon is long",
+        "description": "We design for the next release and for the ones that will have to follow it."
+      }
+    }
+  },
+  "ContactPage": {
+    "metaTitle": "Contact",
+    "metaDescription": "Reach LF DevLabs by WhatsApp, email, or the founder's professional profile on Upwork.",
+    "eyebrow": "Contact",
+    "title": "Start with the channel that fits.",
+    "titleAccent": "Brazil, and beyond.",
+    "description": "LF DevLabs is a Brazilian software engineering practice for companies in the country and abroad. Pricing is defined for each project.",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "A direct conversation about the problem that needs software.",
+    "emailTitle": "Email",
+    "emailText": "Write with the context of the operation and what a useful result would change.",
+    "upworkTitle": "Upwork",
+    "upworkText": "The founder's own professional profile, for clients who want to begin there. It is not an agency account of LF DevLabs.",
+    "upworkCta": "Find me on Upwork",
+    "upworkRules": "When a conversation starts on Upwork, messages, the contract and payment stay on the platform."
+  },
+  "Experience": {
+    "eyebrow": "Experience",
+    "title": "Selected professional experience",
+    "description": "Projects the founder took part in professionally. They are not presented as work delivered entirely by LF DevLabs.",
+    "segment": "Field",
+    "technologies": "Technologies",
+    "responsibilities": "Responsibilities",
+    "visit": "Project link",
+    "upworkCta": "Find me on Upwork",
+    "upworkRules": "When a conversation starts on Upwork, messages, the contract and payment stay on the platform."
+  },
+  "NotFound": {
+    "title": "This page is not on the site.",
+    "description": "The address does not match a published page.",
+    "back": "Back to home"
+  }
+}
